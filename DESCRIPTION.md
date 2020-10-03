@@ -1,0 +1,1 @@
+**R-SCUAD** adalah singkatan dari Robot Soccer Universitas Ahmad Dahlan yang merupakan salah satu divisi di Kelompok Studi **_Robotic Development Community,Program Studi Tenik Elektro,UAD_**.Sejak awal terbentuk hingga sekarang R-SCUAD telah mencatat banyak prestasi,baik di tingkat Regional,Nasional maupun Internasional.
