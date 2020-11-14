@@ -1,4 +1,4 @@
-### Untuk membuat motion pada robot,kami menggunakan koneksi ke software Roboplus.Library program yang berisikan motion,vision,dan lainnya dapat diakses melalui folder framework darwin-op.
+Untuk membuat motion pada robot,kami menggunakan koneksi ke software Roboplus.Library program yang berisikan motion,vision,dan lainnya dapat diakses melalui folder framework darwin-op.
 ## Roboplus 
 Akses ke roboplus dapat dilakukan melalui library file,pilih roboplus kemudian open in terminal.
 ## Build Program
