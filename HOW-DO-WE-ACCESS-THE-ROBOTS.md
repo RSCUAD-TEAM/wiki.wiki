@@ -1,11 +1,11 @@
 ## Akses Remote Desktop
 > untuk mengakses robot diperlukan remote desktop yang terkonfigurasi sesuai dengan robot. remote desktop dapat menggunakan [ultravnc](https://www.uvnc.com/) atau [vncviewer](https://www.realvnc.com/en/connect/download/viewer/) dan kemudian disetting dengan ip 192.168.123.1 sesuai gambar berikut:
 <br>
-<img src="https://drive.google.com/uc?export=view&id=1RZNEkS9EzbqJXcYYT-86ZhnhkqVnee7t" width="800" height="400" /> 
+<img src="https://drive.google.com/uc?export=view&id=1RZNEkS9EzbqJXcYYT-86ZhnhkqVnee7t" width="600" height="300" /> 
 <br><br>
 
 > anda akan diminta memasukan pasword, masukan password _**"odroid"**_ dan tekan enter maka anda akan masuk deskop robot seperti di bawah ini:
-<img src="https://drive.google.com/uc?export=view&id=1yzaKZpvwiTLUQ40E_gpof_7iyDQix_x_" width="800" height="400" />
+<img src="https://drive.google.com/uc?export=view&id=1yzaKZpvwiTLUQ40E_gpof_7iyDQix_x_" width="600" height="300" />
 
 ## Roboplus 
 > Untuk membuat motion pada robot,kami menggunakan koneksi ke software Roboplus.Library program yang berisikan motion,vision,dan lainnya dapat diakses melalui folder framework darwin-op.
