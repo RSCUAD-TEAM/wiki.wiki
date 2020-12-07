@@ -1,5 +1,5 @@
 ## Akses Remote Desktop
-> untuk mengakses robot diperlukan remote desktop yang terkonfigurasi sesuai dengan robot. remote desktop dapat menggunakan [ultravnc](https://www.uvnc.com/) atau [vncviewer](https://www.realvnc.com/en/connect/download/viewer/) dan kemudian disetting dengan ip _192.168.123.1 sesuai gambar berikut:
+> untuk mengakses robot diperlukan remote desktop yang terkonfigurasi sesuai dengan robot. remote desktop dapat menggunakan [ultravnc](https://www.uvnc.com/) atau [vncviewer](https://www.realvnc.com/en/connect/download/viewer/) dan kemudian disetting dengan ip 192.168.123.1 sesuai gambar berikut:
 <br>
 <img src="https://drive.google.com/uc?export=view&id=1RZNEkS9EzbqJXcYYT-86ZhnhkqVnee7t" width="800" height="400" /> 
 <br><br>
