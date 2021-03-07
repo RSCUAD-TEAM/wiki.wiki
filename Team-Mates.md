@@ -1,4 +1,4 @@
-Berikut adalah daftar anggota team yang memperkuat R-SCUAD sejak awal berdiri hingga sekarang.
+Berikut adalah daftar anggota team yang memperkuat R-SCUAD dari masa ke masa.
  
 ### 2013
 2013 adalah tahun pertama bagi R-SCUAD, dengan Ferry Yusmianto sebagai ketua, dan 2 anggota lainnya yaitu Adeng Kusuma Hutomi dan Yayan Destiantoro.
