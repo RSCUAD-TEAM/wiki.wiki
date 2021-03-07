@@ -35,6 +35,6 @@ pilih file offset_tunner kemudian open in terminal,masukkkan perintah ofset tunn
 > Untuk mengatur nilai walking tiap servo pada robot,dapat dilakukan dengan cara masuk ke administrative tasks
 kemudian buka file framework-src-motion-modules selanjutnya pilih walking.cpp
 
-## Melakukan Demo
+## Melakukan Demo walking
 > Robot bisa didemokan apabila sebelumnya melakukan pengaturan untuk jalan robot dengan cara,pilih file project kemudian open in terminal,
 masukkan perintah ./walk_tunner,kemudian anda boleh mengatur nilai yang ada pada halaman selanjutnya.
