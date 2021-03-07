@@ -1,5 +1,10 @@
-Berbeda dengan ketiga robot lain yang masih diakses menggunakan framework Op2, robot 4 ini menggunakan Op3.
-Keunggulan dari Op3 adalah memiliki GUI sehingga akses ke robot terasa lebih mudah dan cepat. Berikut cara Mengakses robot Op3.
+Berbeda dengan ketiga robot lain yang masih diakses menggunakan framework Op2, robot 4 ini menggunakan Op3. Berikut cara Mengakses robot Op3.
+
+## Masuk ke Folder Make Op3
+> Masukan perintah " cd ~/catkin_ws/ - catkin_make - source devel/setup.bash - roslaunch op3_manager op3_manager.launch" kemudian anda akan dirahkan Robot init pose op3.
+
+## Melakukan Demo
+> Untuk melakukan demo, masukan perintah "roslaunch op3_gui_demo op3_demo.launch" pada terminal kemudian jalankan. Setelah itu buka browser dan masukan alamat 192.168.123.1 maka anda akan diarahkan ke Robotis Op2 parameter setting. Pada parameter setting terdapat menu Demo, Soccer, Vision dan Camera. Untuk mengubah Nilai maupun index melalui parameter, cukup lakukan dengan menggeser track bar, kolom display disamping kanan track bar akan menunjukan nilai yang anda geser tadi.
 
 ## Cara membuat Motion
 > Untuk membuat motion atau gerakan baru pada robot, pertama-tama buka terminal kemudian masukan perintah "roslaunch op3_action_editor op3_action_editor.launch" dan jalankan.
@@ -17,7 +22,7 @@ Keunggulan dari Op3 adalah memiliki GUI sehingga akses ke robot terasa lebih mud
 > Menetapkan nilai sebagai acuan gerak pada masing-masing servo, masukan perintah "set" pada terminal kemudian jalankan. Nilai servo akan diatur pada baris stp 7 (baris paling kiri)
 
 ## Menyimpan motion yang telah dibuat
-> Berbeda dengan robot Op2 yang menggunakan "Make file" untuk menyimpan setiap perubahan yang digunaan, untuk menyimpan motion pada robot Op3 cukup dilakukan dengan memasukan perintah "save" pada terminal kemudian jalankan.
+> Untuk menyimpan motion pada robot Op3 cukup dilakukan dengan memasukan perintah "save" pada terminal kemudian jalankan.
 
 # Melihat Full Step
 > Jikan motion telah disimpan dan ingin melihat bagaimana motion diterapan pada robot, buka page motion yang telah dibuat kemudian pada terminal masukan perintah "play" dan jalankan. Untuk menjalankan motion step by step dapat dilakukan dengan memasukan perintah "g "step" pada terminal, contohnya : g "1" maka robot akan melakukan motion step 1.
