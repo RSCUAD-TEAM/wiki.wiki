@@ -12,12 +12,11 @@ R-SCUAD memiliki 3 robot yang masih menggunakan Base framework darwin Op2, pada 
 ## Roboplus 
 > Untuk membuat motion pada robot,kami menggunakan koneksi ke software Roboplus.Library program yang berisikan motion,vision,dan lainnya dapat diakses melalui folder framework darwin-op.
 Akses ke roboplus dapat dilakukan melalui library file,pilih roboplus kemudian open in terminal.
-<img src="https://drive.google.com/file/d/1aQc4R4zqjkG7Hh7YUaDbk24IIj-ZlC4e/view?usp=sharing" width="600" height="300" />
+
 
 ## Build Program
 > Build Program dilakukan dengan cara masuk ke library program,kemudian buka file Bismillah_juara pada terminal,masukkan perintah _make clean_ lalu _make all_.
-<img src="https://drive.google.com/file/d/1_BkBZbimx2QRBzmBm_5jCX64VPtR-Upy/view?usp=sharing" width="600" height="300" />
-<img src="https://drive.google.com/file/d/1EMrZUZl9AzG0DjV-e8iaPN0BTRTxqjoT/view?usp=sharing" width="600" height="300" />
+
 
 
 ## Melihat koneksi Servo
