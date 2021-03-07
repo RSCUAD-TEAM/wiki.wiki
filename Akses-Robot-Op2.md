@@ -1,3 +1,5 @@
+R-SCUAD memiliki 3 robot yang masih menggunakan darwin Op2, pada dasarnya akses ke robot sama, yang membedakan adalah masing-masing robot memiliki motionnya sendiri sesuai dengan perannya dilapangan. Berikut cara kami mengakses robot-robot tersebut.
+
 ## Akses Remote Desktop
 > untuk mengakses robot diperlukan remote desktop yang terkonfigurasi sesuai dengan robot. remote desktop dapat menggunakan [ultravnc](https://www.uvnc.com/) atau [vncviewer](https://www.realvnc.com/en/connect/download/viewer/) dan kemudian disetting dengan ip 192.168.123.1 sesuai gambar berikut:
 <br>
