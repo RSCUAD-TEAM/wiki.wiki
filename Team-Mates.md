@@ -12,7 +12,10 @@ Berikut adalah daftar anggota team yang memperkuat R-SCUAD setiap tahunnya.
 ### 2016
 > Pada tahun 2016, diketuai oleh M. Iqbalul Faiq Hatta, dengan anggota : Bimo Gusti, Syahid Al-Irfan, Riantri Sukma, Berza H. Sanjaya, M. Fazrul Rahman,Muhammad Annas, Bahrul Mizan, Muhammad Irsyad,Ibnu Fauzi, M. fahrurozi, Eka Suci Rahayu.
 
-### 2017-2018
+### 2017
+> Pada tahun 2017, diketuai oleh Syahid Al-Irfan, dengan anggota : Riantri Sukma, Berza H. Sanjaya, M. Fazrul Rahman,Muhammad Annas, Bahrul Mizan, Muhammad Irsyad,Ibnu Fauzi, M. fahrurozi.
+
+### 2018
 > Pada tahun 2017, diketuai oleh Syahid Al-Irfan, dengan anggota : Riantri Sukma, Bahrul Mizan, Muhammad Annas, Muhammad Irsyad, Danu Andrean, M. Arif Maulana, Ahmad Fajri, dan Yenny Rahmawati.
 
 ### 2019
