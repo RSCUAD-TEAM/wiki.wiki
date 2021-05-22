@@ -22,10 +22,10 @@ Berikut adalah daftar anggota team yang memperkuat R-SCUAD setiap tahunnya.
 > Pada tahun 2018, diketuai oleh Syahid Al-Irfan, dengan anggota : Riantri Sukma, Berza H. Sanjaya, M. Fazrul Rahman,Muhammad Annas, Bahrul Mizan, Muhammad Irsyad,Ibnu Fauzi, M. fahrurozi.
 
 ### 2019
-> Pada tahun 2019, diketuai oleh Syahid Al-Irfan, dengan anggota : Riantri Sukma, Bahrul Mizan, Muhammad Annas, Muhammad Irsyad, Danu Andrean, M. Arif Maulana, Ahmad Fajri, dan Yenny Rahmawati.
+> Pada tahun 2019, diketuai oleh Syahid Al-Irfan, dengan anggota : Riantri Sukma, Bahrul Mizan, Muhammad Annas, Muhammad Irsyad, Ibnu Fauzi, Danu Andrean, M. Arif Maulana, Ahmad Fajri, dan Yenny Rahmawati.
 
 ### 2020
-> Pada tahun 2020, diketuai oleh Muhammad Annas, dengan anggota :  Bahrul Mizan, Muhammad Irsyad, Danu Andrean, M. Arif Maulana, Yenny Rahmawati, Ahmad Fajri dan Tosan aji Bayusuta.
+> Pada tahun 2020, diketuai oleh Muhammad Annas, dengan anggota :  Bahrul Mizan, Muhammad Irsyad, Ibnu Fauzi, Danu Andrean, M. Arif Maulana, Yenny Rahmawati, Ahmad Fajri dan Tosan aji Bayusuta.
 
 ### 2021
 > Pada tahun 2021, diketuai oleh Danu Andrean, dengan anggota : M. Arif Maulana, Yenny Rahmawati, Ahmad Fajri, Tosan Aji Bayusuta, Vivy Fauziah, Miftahul alim, Rudiansyah dan Hamdandi.
