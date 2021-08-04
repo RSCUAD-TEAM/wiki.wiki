@@ -1,4 +1,4 @@
-**R-SCUAD** adalah singkatan dari Robo Soccer Universitas Ahmad Dahlan yang merupakan salah satu divisi di Kelompok Studi **_Robotic Development Community, Program Studi Tenik Elektro, UAD_**. R-SCUAD sendiri memiliki dosen pembimbing yaitu **Nuryono satya widodo S.T.,M.Eng**.   
+<a href="https://rscuad.github.io/">**R-SCUAD**</a> adalah singkatan dari Robo Soccer Universitas Ahmad Dahlan yang merupakan salah satu divisi di Kelompok Studi **_Robotic Development Community, Program Studi Tenik Elektro, UAD_**. R-SCUAD sendiri memiliki dosen pembimbing yaitu <a href="https://github.com/nuryonosw">**Nuryono satya widodo S.T.,M.Eng**</a>.   
 
 Tim ini terbentuk pada tahun 2011 dengan nama footbolista sampai tahun 2012 dengan awal mula diketuai oleh **Wahono Cipta Rahayu**. Pada tahun 2013 nama tim berubah menjadi RSCUAD pada awal 2015 robot mulai mempunyai nama masing masing yaitu **Ahmad, Dahlan dan Darwis**<br> 
 
