@@ -1,6 +1,6 @@
 ### Berikut adalah beberapa prestasi yang dicapai RSCUAD :
 
-**Regional:**
+### **Regional:**
 > - Juara 4 Divisi KRSBI-H tingkat Regional 3 (2014)
 > - Juara 2 Divisi KRSBI-H tingkat Regional 3 (2015)
 > - Best Inovation tingkat Regional 3 (2015)
@@ -17,7 +17,7 @@
 > - Best Design tingkat Regional 1 (2021)
 
 
-**Nasional:**
+### **Nasional:**
 > - Juara 4 KRSBI-H Kategori Lomba Kerjasama Robot (2020)
 > - Juara 4 KRSBI-H KAtegori Lomba Kerjasama Robot (2021)
 
