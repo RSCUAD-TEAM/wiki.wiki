@@ -1,12 +1,12 @@
-Berbeda dengan ketiga robot lain yang masih diakses menggunakan framework  darwin Op2, robot 4 ini menggunakan framework Op3. Berikut cara Mengakses  base framework robot Op3.
+Berbeda dengan ketiga robot lain yang masih diakses menggunakan framework  darwin Op2, Botis (robot 4) menggunakan framework Op3. Berikut cara Mengakses  base framework robot Op3.
 
-## Masuk ke Folder Make Op3
+### Masuk ke Folder Make Op3
 > Masukan perintah " cd ~/catkin_ws/ - catkin_make - source devel/setup.bash - roslaunch op3_manager op3_manager.launch" kemudian anda akan diarahkan ke base Robot Init Pose.
 
-## Melakukan Demo
+### Melakukan Demo
 > Untuk melakukan demo, masukan perintah "roslaunch op3_gui_demo op3_demo.launch" pada terminal kemudian jalankan. Setelah itu buka browser dan masukan alamat 192.168.123.1 maka anda akan diarahkan ke parameter setting. Pada parameter setting terdapat menu Demo, Soccer, Vision dan Camera. Untuk mengubah Nilai maupun index melalui parameter, cukup lakukan dengan menggeser track bar, kolom display disamping kanan track bar akan menunjukan nilai yang anda geser tadi.
 
-## Cara membuat Motion
+### Cara membuat Motion
 > Untuk membuat motion atau gerakan baru pada robot, pertama-tama buka terminal kemudian masukan perintah "roslaunch op3_action_editor op3_action_editor.launch" dan jalankan.
 
 ### Melihat motion yang sudah ada
@@ -27,5 +27,5 @@ Berbeda dengan ketiga robot lain yang masih diakses menggunakan framework  darwi
 ### Menyimpan motion yang telah dibuat
 > Untuk menyimpan motion pada robot Op3 cukup dilakukan dengan memasukan perintah "save" pada terminal kemudian jalankan.
 
-## Melihat Full Step
+### Melihat Full Step
 > Jikan motion telah disimpan dan ingin melihat bagaimana motion diterapan pada robot, buka page motion yang telah dibuat kemudian pada terminal masukan perintah "play" dan jalankan. Untuk menjalankan motion step by step dapat dilakukan dengan memasukan perintah "g "step" pada terminal, contohnya : g "1" maka robot akan melakukan motion step 1.
