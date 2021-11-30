@@ -40,7 +40,7 @@ R-SCUAD memiliki 4 robot yang masih menggunakan Base framework darwin Op2, pada 
 > Untuk mengatur nilai walking tiap servo pada robot,dapat dilakukan dengan cara masuk ke administrative tasks kemudian buka file framework-src-motion-modules selanjutnya pilih walking.cpp
 
 <img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walking/5.png" width="600" height="300" />
-<img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walking/7.png" width="600" height="300" />
+<img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walking/7.png" width="600" height="100" />
 
 ### Melakukan Demo walking
 > Robot bisa didemokan apabila sebelumnya melakukan pengaturan untuk jalan robot dengan cara, pilih file project kemudian open in terminal, masukkan perintah ./walk_tunner, kemudian anda boleh mengatur parameter yang ada pada halaman selanjutnya.
@@ -48,7 +48,7 @@ R-SCUAD memiliki 4 robot yang masih menggunakan Base framework darwin Op2, pada 
 <img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walktunner/1.png" width="600" height="300" />
 <img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walktunner/2.png" width="600" height="300" />
 <img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walktunner/3.png" width="600" height="300" />
-<img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walktunner/4.png" width="600" height="100" />
+<img src="https://github.com/R-SCUAD-PROGRESS/wiki/blob/main/asset/walktunner/4.png" width="600" height="300" />
 
 ### Menjalankan 1 misi penuh
 > Untuk melakukan demo atau memerintahkan robot untuk menjalani 1 misi penuh, pertama-tama masuk melalui VNC Viewer, kemudian masukkan alamat ip 162.168.123.1, setelah itu anda akan diarahkan ke halaman selanjutnya daa melihat file robot-1-2020komunikasi, buka file tersebut dengan cara klik kanan kemudian openfolder as root untuk masuk ke administrative task, masukkan kata sandi robot,kemudian buka file linux-project, kemudian buka file bismillah_juara dengan cara klik kanan dan open in terminal,pada halaman comand windows masukkan perintah ./demo.
