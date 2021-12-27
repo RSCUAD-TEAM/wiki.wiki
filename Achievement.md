@@ -20,7 +20,7 @@
 
 ### **Nasional:**
 > - Juara 4 KRSBI-H Kategori Lomba Kerjasama Robot (2020)
-> - Juara 4 KRSBI-H KAtegori Lomba Kerjasama Robot (2021)
+> - Juara 4 KRSBI-H Kategori Lomba Kerjasama Robot (2021)
 
 ### **Internasional:**
 > - 3rd Place Wigh Lifting FIRA 2015, Daejon
