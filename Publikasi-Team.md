@@ -1,0 +1,1 @@
+Berikut adalah publikasi dari AnggotaR-SCUAD:
