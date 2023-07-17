@@ -16,7 +16,7 @@
 > - Juara Harapan kategori Lomba Lari tingkat Regional 1 (2021)
 > - Juara Harapan kategori Lomba Menggiring Bola tingkat Regional 1 (2021)
 > - Best Design tingkat Regional 1 (2021)
-> - Juara 2 KRSBI-H kategori Lomba Kerjasama Robot (2023)
+> - Juara 2 KRSBI-H kategori Lomba Kerjasama Robot tingkat Regional 1 (2023)
 
 
 ### **Nasional:**
