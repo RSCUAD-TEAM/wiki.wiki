@@ -1,5 +1,8 @@
 Berbeda dengan ketiga robot lain yang masih diakses menggunakan framework  darwin Op2, Botis (robot 4) menggunakan framework Op3. Berikut cara Mengakses  base framework robot Op3.
 
+## you can see the official documentation
+> https://emanual.robotis.com/docs/en/platform/op3/tutorials/
+
 ### Masuk ke Folder Make Op3
 > Masukan perintah " cd ~/catkin_ws/ - catkin_make - source devel/setup.bash - roslaunch op3_manager op3_manager.launch" kemudian anda akan diarahkan ke base Robot Init Pose.
 
