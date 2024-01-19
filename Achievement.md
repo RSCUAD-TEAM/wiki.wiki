@@ -29,4 +29,5 @@
 ### **Internasional:**
 > - 3rd Place Wigh Lifting FIRA 2015, Daejon
 > - 3rd Place Wall Climbing FIRA 2015, Daejon
-
+> - 1st Place Influencer award - university category RoboCup Asia Pasific 2023, South Korea
+> - 2nd Place RoboCupSoccer - Humanoid League(Kid Size) 2023, South Korea
