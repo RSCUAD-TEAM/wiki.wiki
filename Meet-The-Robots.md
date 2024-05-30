@@ -3,16 +3,19 @@
 
 ### Saat ini R-SCUAD memiliki 5 robot yaitu Ahmad, Dahlan, Darwis, Botis dan Kim Dummy.
 ### Ahmad - Robot 1
-> Ahmad berpartisipasi pada kategori Lomba Menggiring Bola (LMB) di Kontes Robot Indonesia.
+> Ahmad berpartisipasi pada kategori Lomba Menggiring Bola (LMB) di Kontes Robot Indonesia(2020-2021).
 
 ### Dahlan - Robot 2
-> Dahlan berpartisipasi pada kategori Lomba Kerjasama Robot (LKR), sebagai robot 2.
+> Dahlan berpartisipasi pada kategori Lomba Kerjasama Robot (LKR) (2020-2021).
 
 ### Darwis - Robot 3
-> Darwis berpartisipasi pada kategori Lomba Kerjasama Robot (LKR), sebagai robot 1.
+> Darwis berpartisipasi pada kategori Lomba Kerjasama Robot (LKR) (2020-2021).
 
 ### Botis - Robot 4
-> Botis berpartisipasi pada kategori Lomba Lari (LL).
+> Lahir pada tahun 2019, debut pertama pada tahun 2020. Botis berpartisipasi pada kategori Lomba Lari (LL).
 
-### Kim Dummy - Robot 5
-Dummy adalah robot yang dibuat sebagai media riset team dalam pengembangan baik software maupun hardware.
+### Fabio - Robot 5 
+> Robot jangkung. lahir tahun 2021 dan belum pernah debut.
+
+### Kim Dummy - Robot 6
+> Dummy adalah robot yang dibuat sebagai media riset team dalam pengembangan baik software maupun hardware.
