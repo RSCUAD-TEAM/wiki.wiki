@@ -33,8 +33,8 @@ Berikut adalah daftar anggota team yang memperkuat R-SCUAD setiap tahunnya.
 ### 2022
 > Pada tahun 2022, diketuai oleh <a href="https://github.com/alimmiftahul">Miftahul alim</a>, dengan anggota : <a href="https://github.com/drunkenbib">Vivy Fauziah</a>, <a href="https://github.com/kataphrakt">Fadli Yusuf</a>, <a href="https://github.com/itsmedhani">Nur Ramadhani</a>, <a href="https://github.com/ara014">Rudiansyah</a>, <a href="https://github.com/dansecret">Hamdandih</a>, Fendi dan <a href="https://github.com/sonybesari">Sony</a>
 
-### 2023
+### 2022-2023
 > Pada tahun 2023, diketuai oleh <a href="https://github.com/ara014">Rudiansyah</a>, dengan anggota : <a href="https://github.com/kataphrakt">Fadli Yusuf</a>, <a href="https://github.com/itsmedhani">Nur Ramadhani</a>, <a href="https://github.com/dansecret">Hamdandih</a>, <a href="https://github.com/diananisa">Dian Anisa Putri, <a href="https://github.com/Dikaa01">Rashid Syihan Adhika</a>, <a href="https://github.com/hasnaulia">Qothrunnada Hasna Aulia</a>, <a href="https://github.com/Fathur00000007">Fathurrahman</a>, <a href="https://github.com/riandrarm">Riandra Restu Mahestra</a>, <a href="https://github.com/sirly82">Sirly Ziadatul Mustafidah</a>, dan fendi
 
-### 2023
+### 2023-2024
 > Pada tahun 2023, diketuai oleh <a href="https://github.com/dansecret">Hamdandih</a>, dengan anggota : Qothrunnada Hasna aulia, Riandra restu, Dika,Sirly,Dian,arvin,akbar,ikhwan,raja,siti,aminullah,median,rafi
