@@ -26,7 +26,7 @@
 > - Juara 4 KRSBI-H Kategori Lomba Kerjasama Robot (2021)
 > - perempat Final KRSBI-H (2022)
 > - perempat Final KRSBI-H (2023)
-> - perempat Final KRSBI-H (2023)
+> - perempat Final KRSBI-H (2024)
 
 ### **Internasional:**
 > - 3rd Place Wigh Lifting FIRA 2015, Daejon
